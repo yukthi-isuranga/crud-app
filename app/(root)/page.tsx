@@ -1,5 +1,5 @@
-import UserForm from './utils/form';
-import UserList from './utils/userList';
+import UserForm from '../utils/form';
+import UserList from '../utils/userList';
 
 export default async function Home() {
   return (
