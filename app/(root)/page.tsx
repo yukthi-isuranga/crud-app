@@ -1,5 +1,6 @@
 import UserForm from '../utils/form';
 import UserList from '../utils/userList';
+import ModelComponent from '../utils/model';
 
 export default async function Home() {
   return (
@@ -12,6 +13,7 @@ export default async function Home() {
           {/* Right */}
           <UserList />
         </div>
+        {/* <ModelComponent /> */}
       </main>
     </div>
   );
